@@ -1,0 +1,223 @@
+*{
+    margin:0%;
+    font-family: "Afacad Flux", serif;
+    font-weight: 300;
+  
+
+};
+h1{
+    font-style: bold;
+    font-weight:bold;
+   
+}
+
+html{
+    scroll-behavior: smooth;
+}
+nav{
+    background-color:rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(17px);
+    display: flex;
+    position:fixed;
+    flex-wrap: wrap;
+    bottom: 0;
+    z-index: 1;
+    justify-content:space-around;
+    /* border-radius: 10px; */
+    /* margin: 8px;
+    margin-left: 10px;
+    margin-right: 10px; */
+    padding: 20px;
+    left: 0;
+    right: 0;
+
+    border: solid 1px rgb(230, 230, 230);
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+  
+    
+ 
+
+}
+
+.into img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    margin-bottom: 7px;
+    margin-top: 220px;
+    
+}
+
+.into h1{
+    margin: 25px;
+}
+   
+button{
+    border: none;
+    width: 140px;
+    height: 50px;
+    font-size: large;
+    border-radius: 50px;
+    background-color: rgb(222, 222, 222);
+    color: rgb(0, 0, 0);
+    margin: 25px;
+    margin-bottom: 15px;
+}
+button:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgb(167, 167, 167);
+   
+}
+footer img{
+    margin: 17px;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    background-color: rgb(222, 222, 222);
+    border-radius: 100%;
+}
+footer img:hover{
+    background-color: rgb(167, 167, 167);
+}
+
+
+.about{
+    padding-top: 70px;
+    margin-top: 7%;
+    padding-bottom: 40px;
+   
+}
+.experiences,.education{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 30%;
+    height: 23vh;
+    border-radius: 19px; 
+    background-color:rgb(192, 192, 192);
+    color: rgb(0, 0, 0);
+}
+
+.warpping{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 21%;
+    margin-bottom: 50px;
+}
+.about-discrption{
+    width: 80%;
+    height: fit-content;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid grey;
+    border-radius: 19px;
+    padding: 16px;
+ 
+}
+.works{
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+.skills{
+    width: 80%;
+    padding: 16px;
+    height: 180px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid grey;
+    border-radius: 19px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    flex-direction: row;
+    align-items: center; 
+}
+iframe{
+    width:800px;
+    height: 500px;
+    border: none;
+    border-radius: 19px;
+    padding: 2px;
+    border: 1px solid rgb(185, 185, 185);
+}
+
+.name{
+    margin-left: 20px;
+    display: flex;
+}
+.name img{
+    margin-top:9.5px;
+    margin-left:20px;
+}
+
+.resume img{
+   
+    margin-top: 13px;
+  
+}
+.resume{
+     padding-top: 90px;
+  
+}
+footer{
+    height: 45vh;
+    border-radius: 15px;
+  
+
+}
+u{
+    padding-top: 9px;
+}
+@media screen and (max-width:500px){
+    .warpping{
+        flex-direction: column;
+        align-items: center;
+    }
+    .experiences,.education{
+      width: 320px;
+      margin-bottom: 25px;
+    }
+    .skills{
+        flex-direction: column;
+        height: fit-content;
+        padding: 15px;
+        justify-content: center;
+        align-items: center;
+    }
+    .name{
+        margin-left: 0px;
+        margin-bottom: 15px;
+       
+    }
+    .name img{
+        margin-top: 9.4px;
+        margin-left:0px; 
+    }
+     
+    nav{
+        /* margin: 5px;
+        margin-left: 10px;
+        margin-right: 10px; */
+    }
+    .into img{
+        margin-top: 115px;
+    }
+    footer{
+        margin-bottom: 200px;
+    }
+    .works{
+        padding-top: 60px;
+        padding-bottom: 50px;
+    }
+    iframe{
+        width:324px;
+        height: 190px;
+    }
+    *{
+        font-size: 14;
+    }
+}
